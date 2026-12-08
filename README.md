@@ -8,6 +8,15 @@ It serves the SD card on port 5000 whenever you are on the Home Menu, and shows
 > console yet. Treat the first boot as a
 > test and keep a PC with an SD reader nearby (see *Recovery*).
 
+## Download
+
+Grab `bgftpd.cia` from the [latest release](https://github.com/Zabhahs/FTP3/releases/latest),
+or scan this with FBI (*Remote Install* → *Scan QR Code*):
+
+![QR code for bgftpd.cia](qr.png)
+
+Installing the CIA alone does nothing; follow *Install* below to have it start at boot.
+
 ## When it runs
 
 The server is up only while **all** of these are true. Otherwise every socket is
